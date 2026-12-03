@@ -1,6 +1,6 @@
 ### Hi, I'm Rhea Grace Balatero 👋
 
-I'm a Computer Science student, full-stack developer, and **Mindanao Tech Leader** based in **Digos City, Philippines**. I build practical, end-to-end software that streamlines operations and improves efficiency—bridging **full-stack systems, data intelligence, hardware/IoT, and Web3**.
+I'm a Computer Science student, full-stack developer, and a member of the **Mindanao Tech Leader** based in **Digos City, Philippines**. I build practical, end-to-end software that streamlines operations and improves efficiency—bridging **full-stack systems, data intelligence, hardware/IoT, and Web3**.
 
 As an active student leader in tech organizations and an advocate for **Blockchain Education**, I focus on turning complex technical concepts into accessible, real-world solutions for institutions and communities across Mindanao.
 
@@ -30,7 +30,7 @@ As an active student leader in tech organizations and an advocate for **Blockcha
 
 ### 🌐 Leadership, Community & Current Focus
 
-* **Mindanao Tech Leaders & Blockchain Education:** Leading blockchain literacy initiatives and community workshops while actively studying and building in **Web3 development**.
+* **Mindanao Tech Leaders & Blockchain Education:** advocating and interested in blockchain literacy initiatives and community workshops while actively studying and building in **Web3 development**.
 * **Tech Organization Leadership:** Active student leader driving technical workshops, hackathons, and operational systems for campus and regional developer communities.
 * **Operational Software & Data Intelligence:** Designing reliable, human-centered systems and exploring data analytics for post-graduation engineering and systems roles.
 
